@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Wedding of Bagus & Ayu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="cover" class="cover-page">
+        <div class="cover-content">
+            <h3 class="animate fade-down">Undangan Pernikahan</h3>
+
+            <div class="frame-oval animate zoom-in">
+                <img src="assets/cover.jpg" alt="Cover Pasangan">
+            </div>
+
+            <h1 class="animate fade-up">Bagus & Ayu</h1>
+            <p class="animate fade-up">Kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+            <button class="btn-gold btn-buka animate zoom-in" onclick="bukaUndangan()">
+                <i class="fas fa-envelope-open"></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <div id="konten" class="main-content">
+
+        <audio id="lagu" loop>
+            <source src="gamelan.mp3" type="audio/mpeg">
+        </audio>
+        <button id="tombolMusik" class="btn-musik putar" onclick="aturMusik()">
+            <i class="fas fa-music"></i>
+        </button>
+
+        <section id="mempelai" class="section section-light seksi-pantau">
+            <div style="width: 100%;">
+                <div class="script-font animate fade-down" style="margin-bottom: 10px;">B | A</div>
+                <h3 class="animate fade-down"
+                    style="font-size: 1rem; color: var(--text-dark); margin-bottom: 20px; font-weight: normal;">
+                    ASSALAMU'ALAIKUM WR. WB.</h3>
+                <p class="animate fade-up" style="margin-bottom: 40px; font-size: 0.9rem; padding: 0 20px;">Tanpa
+                    mengurangi rasa hormat. Kami
+                    mengundang Bapak/Ibu/Saudara/i serta Kerabat sekalian untuk menghadiri acara pernikahan kami:</p>
+
+                <div class="frame-arch animate fade-right">
+                    <img src="assets/laki.jpg" alt="Groom" class="img-pasangan">
+                </div>
+                <h3 class="nama-pasangan animate fade-right">Bagus Pambudi</h3>
+                <p class="ortu-pasangan animate fade-right">Putra dari Bpk. Subagyo & Ibu Ningsih</p>
+
+                <div class="dan-simbol animate zoom-in">&</div>
+
+                <div class="frame-arch animate fade-left">
+                    <img src="assets/wanita.jpg" alt="Bride" class="img-pasangan">
+                </div>
+                <h3 class="nama-pasangan animate fade-left">Ayu Lestari</h3>
+                <p class="ortu-pasangan animate fade-left">Putri dari Bpk. Haryanto & Ibu Sulastri</p>
+            </div>
+        </section>
+
+        <section id="acara" class="section section-dark seksi-pantau">
+            <div style="width: 100%;">
+                <div class="script-font animate fade-down" style="margin-bottom: 10px;">Acara Pernikahan</div>
+
+                <div class="box-info animate fade-right">
+                    <h3>Akad Nikah</h3>
+                    <p><i class="far fa-calendar-check"></i> Minggu, 28 Februari 2026</p>
+                    <p><i class="far fa-clock"></i> 08.00 - 10.00 WIB</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pendopo Keraton Surakarta</p>
+                    <br>
+                    <a href="#" class="btn-gold" style="font-size: 0.85rem; padding: 8px 20px;"><i
+                            class="fas fa-map"></i> Buka Peta</a>
+                </div>
+
+                <div class="box-info animate fade-left">
+                    <h3>Resepsi</h3>
+                    <p><i class="far fa-calendar-check"></i> Minggu, 28 Februari 2026</p>
+                    <p><i class="far fa-clock"></i> 11.00 WIB - Selesai</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pendopo Keraton Surakarta</p>
+                    <br>
+                    <a href="#" class="btn-gold" style="font-size: 0.85rem; padding: 8px 20px;"><i
+                            class="fas fa-map"></i> Buka Peta</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="section section-light seksi-pantau">
+            <div style="width: 100%;">
+                <div class="script-font animate fade-down" style="margin-bottom: 20px;">Love Story</div>
+                <p class="animate fade-up" style="margin-bottom: 30px; font-size: 0.9rem; padding: 0 20px;">Kami
+                    dipertemukan melalui proses taaruf dengan niat yang sama, saling mengenal dalam kesederhanaan dan
+                    menjaga batasan. Dengan keyakinan serta restu keluarga, kami mantap melangkah menuju pernikahan
+                    untuk memulai kisah dalam keberkahan.
+
+                </p>
+                <div class="galeri-grid">
+                    <img src="assets/download (1).jpg" alt="Foto 1" class="animate fade-right">
+                    <img src="assets/download.jpg" alt="Foto 2" class="animate fade-left">
+                    <img src="assets/pasangan.jpg" alt="Foto 3" class="animate fade-right">
+                    <img src="assets/pasangan1.jpg" alt="Foto 4" class="animate fade-left">
+                </div>
+            </div>
+        </section>
+
+        <section id="gift" class="section section-dark seksi-pantau">
+            <div style="width: 100%;">
+                <h2 class="judul-seksi animate fade-down">Wedding Gift</h2>
+                <p class="animate fade-up" style="margin-bottom: 20px; font-size: 0.9rem; padding: 0 10px;">Kehadiran
+                    dan doa restu Anda adalah
+                    anugerah terindah bagi kami. Namun jika Anda ingin memberikan tanda kasih, dapat melalui:</p>
+
+                <div class="box-info animate zoom-in">
+                    <img src="assets/bca.png" alt="BCA"
+                        style="height: 35px; margin-bottom: 15px; filter: brightness(0) invert(1);">
+                    <h2 style="letter-spacing: 2px;">1234 567 890</h2>
+                    <p>a.n. Bagus Pambudi</p>
+                    <button class="btn-gold" onclick="salinRekening()"
+                        style="font-size: 0.85rem; padding: 8px 20px; border-radius: 20px; margin-top: 10px;">
+                        <i class="far fa-copy"></i> Salin Rekening
+                    </button>
+                </div>
+
+                <div class="box-info animate zoom-in">
+                    <img src="assets/bca.png" alt="BCA"
+                        style="height: 35px; margin-bottom: 15px; filter: brightness(0) invert(1);">
+                    <h2 style="letter-spacing: 2px;">0987 654 321</h2>
+                    <p>a.n. Ayu Lestari</p>
+                    <button class="btn-gold" onclick="salinRekening()"
+                        style="font-size: 0.85rem; padding: 8px 20px; border-radius: 20px; margin-top: 10px;">
+                        <i class="far fa-copy"></i> Salin Rekening
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="penutup" class="section section-light seksi-pantau"
+            style="min-height: auto; padding-top: 40px; padding-bottom: 120px;">
+            <div style="width: 100%; max-width: 500px; margin: 0 auto;">
+                <p class="animate fade-up"
+                    style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px; font-weight: 500;">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.
+                </p>
+                <div class="script-font animate zoom-in" style="font-size: 3.5rem; margin-bottom: 20px;">Bagus & Ayu
+                </div>
+            </div>
+
+            <div class="footer-credit animate fade-up">
+                Created with <i class="fas fa-heart" style="color: #ff4757;"></i> by <strong>Anno.Tech</strong>
+            </div>
+        </section>
+
+        <nav class="nav-bawah">
+            <a href="#mempelai" class="nav-item aktif"><i class="fas fa-heart"></i><span>Mempelai</span></a>
+            <a href="#acara" class="nav-item"><i class="fas fa-calendar-alt"></i><span>Acara</span></a>
+            <a href="#galeri" class="nav-item"><i class="fas fa-images"></i><span>Galeri</span></a>
+            <a href="#gift" class="nav-item"><i class="fas fa-gift"></i><span>Gift</span></a>
+        </nav>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
